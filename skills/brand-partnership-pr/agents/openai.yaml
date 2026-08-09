@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Partnership PR"
+  short_description: "Co-branded announcement package with equal logo treatment"
+  default_prompt: "Use $brand-partnership-pr with these two logos and verified facts."

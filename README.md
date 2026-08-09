@@ -39,15 +39,15 @@ Two people across two functions used these in production. That is a small number
 
 ## Skills
 
-| Skill | What it does | Status |
+| Skill | What it does | The one idea in it |
 |---|---|---|
-| [`brand-poster-design`](skills/brand-poster-design/) | Campaign visuals, metric overviews, leaderboards, launches, countdowns, warnings. Eight layouts plus a quality gate. | Available |
-| `brand-social-copy` | Platform-differentiated post copy from one source message | Coming |
-| `brand-news-brief` | Turn a sourced news item into a briefing plus visual direction | Coming |
-| `brand-partnership-pr` | Co-branded announcements where two logo systems must coexist | Coming |
-| `brand-meme-prompts` | Turn a scene into an on-character image prompt | Coming |
+| [`brand-poster-design`](skills/brand-poster-design/) | Campaign visuals, metric overviews, leaderboards, launches, countdowns, warnings | Eight layouts plus a pre-delivery gate. Generate the background, composite the text separately. |
+| [`brand-social-copy`](skills/brand-social-copy/) | One source message into platform-differentiated post copy | Publishable copy and review translation stay physically separated, so the wrong half never ships. |
+| [`brand-news-brief`](skills/brand-news-brief/) | An external news item into a branded content kit | Write the fact list and the interpretation list before writing any copy. |
+| [`brand-partnership-pr`](skills/brand-partnership-pr/) | Co-branded announcements where two logo systems must coexist | Never upgrade the relationship. A conversation is not a partnership. |
+| [`brand-character-prompts`](skills/brand-character-prompts/) | A scene into a prompt that keeps a brand character consistent | Models drift on material first, proportion second. State the negatives before the scene. |
 
-Skills are being ported one at a time from a private production version. Each one gets de-branded, generalised, and rewritten so it stands on its own.
+All five are ported from a private production version. Each was de-branded, generalised and rewritten so it stands on its own, and each carries the specific lesson that made it necessary.
 
 ---
 

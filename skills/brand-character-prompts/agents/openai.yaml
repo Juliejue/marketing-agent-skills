@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Character Prompts"
+  short_description: "Keep a brand character consistent across generated scenes"
+  default_prompt: "Use $brand-character-prompts for this scene. Read the character rules in brand/BRAND.md first."

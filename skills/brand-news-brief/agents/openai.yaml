@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand News Brief"
+  short_description: "Turn a news item into a branded content kit"
+  default_prompt: "Use $brand-news-brief on this article. Read brand/BRAND.md first."

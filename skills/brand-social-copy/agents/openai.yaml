@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Social Copy"
+  short_description: "Platform-differentiated social copy from one source message"
+  default_prompt: "Use $brand-social-copy for this source material. Read brand/BRAND.md first."
