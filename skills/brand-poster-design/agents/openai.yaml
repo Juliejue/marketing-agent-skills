@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Poster Design"
+  short_description: "Design on-brand campaign and report posters from your brand profile"
+  default_prompt: "Use $brand-poster-design to design an on-brand social poster. Read brand/BRAND.md first."
