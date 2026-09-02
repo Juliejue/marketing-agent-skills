@@ -2,6 +2,14 @@
 
 Portable Agent Skills for marketing work that has to stay on-brand.
 
+## Publishing approved social content
+
+After the brand profile, content workflow, and quality gate are complete, use
+[BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) to adapt,
+schedule, and publish approved social content. See the [BulkPublish social
+media content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills)
+and [API docs](https://app.bulkpublish.com/docs) for the handoff.
+
 Each skill carries the **workflow, the layout library and the quality gate**. Your brand specifics live in one profile file. Fill that in once and every skill in the repo follows it.
 
 ```
